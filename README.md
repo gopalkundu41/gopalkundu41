@@ -34,17 +34,6 @@ Mechanical Design Engineer with **8+ years of experience** in mechanical design,
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Focus |
-| :--- | :--- | :--- |
-| **3D Viewer** | Interactive browser-based 3D model viewer for inspecting assemblies and geometry. | `Web 3D` `Visualization` |
-| **Free CAD File Viewer** | Lightweight utility for opening and inspecting standard CAD formats without heavy licenses. | `CAD` `Utility` |
-| **Excel Data Analysis Tool** | Client-side spreadsheet processing, lookup, and data validation utility for engineering datasets. | `Automation` `Data` |
-| **Download File Manager** | Streamlined file organization and batch download management utility. | `Productivity` `Web App` |
-
----
-
 ### 🤝 Connect
 
 - 🌐 **Portfolio:** [gopalkundu.com](https://gopalkundu.com/)
